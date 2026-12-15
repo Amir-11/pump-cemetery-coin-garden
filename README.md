@@ -11,16 +11,17 @@ Real-time Solana token lifecycle intelligence dashboard tracking **Pump.fun** la
 
 ## Tech Stack
 
-- **Language:** TypeScript
-- **Frontend:** React / Vite / Tailwind CSS
-- **Data & RPC:** Solana Web3 / Mainnet RPC, DexScreener API
+- **Framework & Runtime:** TanStack Start, React, TypeScript, Vite, Bun
+- **Database & Backend:** PostgreSQL, Drizzle ORM, Supabase
+- **Styling & UI:** Tailwind CSS, shadcn/ui
+- **Data & Blockchain:** Solana Web3 / Mainnet RPC, DexScreener API
 
 ## Quick Start
 
 ``bash
 git clone [https://github.com/Amir-11/pump-cemetery-coin-garden.git](https://github.com/Amir-11/pump-cemetery-coin-garden.git)
 cd pump-cemetery-coin-garden
-npm install
+bun install
 cp .env.example .env
-npm run dev
+bun run dev
 ``
