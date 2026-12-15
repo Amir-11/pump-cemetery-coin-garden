@@ -28,3 +28,13 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- 3D world lives in `src/game/`: `sim/` is plain TypeScript (rules, layout, collision, wallet scan, mock data) with no React or three.js imports; `scene/` only draws it; `ui/` is the HUD. Why: rules stay unit-testable (`src/test/cemetery-rules.test.ts`).
+- Per-frame state (player pose, input) lives in `src/game/player.ts`, mutated in `useFrame`; never in React state. Why: a state setter per frame re-renders the whole scene.
+- Graves, fences and trees are instanced meshes and each cemetery shows one section at a time (`GRAVES_PER_SECTION`). Why: wallets can hold thousands of dead coins.
+- `/` is an `ssr: false` route. Why: the canvas and its browser APIs cannot render on the server.
+- Wallet scans go through `scanWallet` (`sim/scan.ts`): the server function uses public RPCs; a user's custom RPC is called from the browser only. Why: the server never fetches a user-supplied URL.
+- Flower counts are shared data in the `grave_flowers` table, written only through the `leave_flower` database function. Why: visitors may add one flower but never edit counts.
+- Named trader cemeteries and demo wallets are generated mock data (`sim/mock.ts`), not real holdings.
