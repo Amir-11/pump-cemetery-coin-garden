@@ -1,24 +1,26 @@
-# Pump Cemetery Coin Garden
+# Pump Cemetery // Coin Garden
 
-Implement exactly the screenshot and nothing else
+Real-time Solana token lifecycle intelligence dashboard tracking **Pump.fun** launches — separating surviving graduates ("Coin Garden") from rugged, abandoned, and liquidity-drained tokens ("Pump Cemetery").
 
-This project was built with [Lovable](https://lovable.dev).
+## Core Features
 
-## Build with Lovable
+- **Graveyard vs. Garden Classification:** Automatically categorizes tokens based on bonding curve progress, Raydium/PumpSwap graduation status, 24h volume decay, and liquidity health.
+- **On-Chain Telemetry & Market Data:** Aggregates live market caps, price action, holder concentration, and top-10 wallet distribution via Solana RPC and DexScreener APIs.
+- **Rug & Dormancy Detection:** Flags dead liquidity pools, dev-dump patterns, and inactive contracts in real time.
+- **High-Contrast Dark Terminal UI:** Built for rapid scanning with zero clutter and instant filtering.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/26861214-101c-4374-a40a-28a2934ed643).
+## Tech Stack
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+- **Language:** TypeScript
+- **Frontend:** React / Vite / Tailwind CSS
+- **Data & RPC:** Solana Web3 / Mainnet RPC, DexScreener API
 
-## Development
+## Quick Start
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+``bash
+git clone [https://github.com/Amir-11/pump-cemetery-coin-garden.git](https://github.com/Amir-11/pump-cemetery-coin-garden.git)
+cd pump-cemetery-coin-garden
+npm install
+cp .env.example .env
 npm run dev
-```
+``
